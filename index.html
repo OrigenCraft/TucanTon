@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TucanTon — Comida rica en un ambiente como en casa</title>
+<meta name="description" content="TucanTon · Hamburguesas, hot dogs, alitas, boneless y mojitos. Comida rica para compartir en un ambiente hogareño y relajado. Pide por WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,600&family=Baloo+2:wght@500;600;700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="order.css">
+</head>
+<body>
+
+<!-- ============================ NAV ============================ -->
+<nav class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="TucanTon inicio">
+      <img src="assets/toucan.png" alt="Tucán de TucanTon">
+      <span class="name">Tucan<b>Ton</b></span>
+    </a>
+    <div class="nav-links" id="navLinks">
+      <a href="#especialidades">Especialidades</a>
+      <a href="#menu">Menú</a>
+      <a href="#ubicacion">Ubicación</a>
+      <a class="btn btn-wa" href="https://wa.me/5217772578866" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.82 11.82 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.515 5.26l-.999 3.648 3.973-1.06zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.148-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.71.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.247-.694.247-1.289.173-1.413z"/></svg>
+        Pedir
+      </a>
+    </div>
+    <button class="cart-btn" id="cartBtn" aria-label="Ver mi pedido">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1.6"></circle><circle cx="18" cy="21" r="1.6"></circle><path d="M2.5 3h2l2.2 12.4a2 2 0 0 0 2 1.6h8.2a2 2 0 0 0 2-1.6L22 7H6.2"></path></svg>
+      <span class="cart-badge" id="cartBadge">0</span>
+    </button>
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<span id="top"></span>
+
+<!-- ============================ HERO ============================ -->
+<header class="hero" id="hero">
+  <img class="mountains" src="assets/mountains.png" alt="" style="height:240px; object-fit:cover; object-position:bottom;">
+  <img class="botanical" src="assets/leaf-monstera.png" alt="" style="width:160px; top:128px; left:-78px; transform:rotate(-12deg); opacity:.6;">
+  <img class="botanical" src="assets/eucalyptus.png" alt="" style="width:120px; top:30px; right:6%; opacity:.7;">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="hero-copy reveal">
+        <span class="eyebrow">Comida rica · ambiente como en casa</span>
+        <h1>Antójate en <span class="leaf-word">TucanTon</span> <img src="assets/toucan.png" alt="Tucán" style="width:1.2em;height:1.2em;display:inline;vertical-align:-.15em;"></h1>
+        <p class="slogan">Hamburguesas, alitas, boneless y mojitos hechos con cariño — para comer rico y estar a gusto.</p>
+        <div class="hero-cta">
+          <a class="btn btn-wa btn-lg" href="https://wa.me/5217772578866" target="_blank" rel="noopener">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.82 11.82 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.515 5.26l-.999 3.648 3.973-1.06zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.148-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.71.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.247-.694.247-1.289.173-1.413z"/></svg>
+            Pedir por WhatsApp
+          </a>
+          <a class="btn btn-ghost btn-lg" href="#menu">Ver menú</a>
+        </div>
+        <div class="hero-chips">
+          <span class="chip"><span class="dot" id="openDot"></span><span id="openLabel">Hoy abierto · 6–10 pm</span></span>
+          <span class="chip">🍔 7 hamburguesas de la casa</span>
+        </div>
+      </div>
+
+      <div class="hero-art reveal">
+        <div class="hero-blob"></div>
+        <img class="hero-plate" src="assets/burger.png" alt="Hamburguesa TucanTon">
+        <img class="botanical" src="assets/leaf-sage.png" alt="" style="width:90px; left:-10px; bottom:0; transform:rotate(8deg);">
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ====================== ESPECIALIDADES ====================== -->
+<section class="section" id="especialidades">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Nuestras especialidades</span>
+      <h2>Lo que cocinamos con cariño</h2>
+      <p>Recetas de casa, ingredientes frescos y mucho sabor. Algo para cada antojo.</p>
+    </div>
+    <div class="spec-grid">
+      <article class="spec-card reveal">
+        <span class="tag">7 estilos</span>
+        <div class="spec-thumb"><img src="assets/burger.png" alt="Hamburguesas"></div>
+        <h3>Hamburguesas</h3>
+        <p>Carne 100% de res a la parrilla, pan tostado y nuestros ingredientes de la casa.</p>
+      </article>
+      <article class="spec-card reveal">
+        <div class="spec-thumb"><img src="assets/hotdog.png" alt="Hot Dogs"></div>
+        <h3>Hot Dogs</h3>
+        <p>Salchicha jugosa, pan suavecito y todos los toppings que te gustan.</p>
+      </article>
+      <article class="spec-card reveal">
+        <span class="tag">6 sabores</span>
+        <div class="spec-thumb"><img src="assets/wings.png" alt="Alitas"></div>
+        <h3>Alitas</h3>
+        <p>Crujientes por fuera, jugosas por dentro. Mango habanero, BBQ, búfalo y más.</p>
+      </article>
+      <article class="spec-card reveal">
+        <div class="spec-thumb"><img src="assets/boneless.png" alt="Boneless"></div>
+        <h3>Boneless</h3>
+        <p>Trocitos de pechuga empanizada bañados en tu salsa favorita. Con ranch.</p>
+      </article>
+      <article class="spec-card reveal">
+        <span class="tag">½L · 1L</span>
+        <div class="spec-thumb"><img src="assets/mojito.png" alt="Mojitos"></div>
+        <h3>Mojitos</h3>
+        <p>Refrescantes y bien preparados — tradicional, maracuyá y fruta de temporada.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ====================== MENÚ DESTACADO ====================== -->
+<section class="section" id="menu">
+  <img class="botanical" src="assets/leaf-sprig.png" alt="" style="width:110px; top:50px; left:2%; opacity:.55; transform:rotate(-8deg);">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Menú destacado</span>
+      <h2>Los más pedidos</h2>
+      <p>Una probadita de lo que nos encanta preparar. Elige tu categoría.</p>
+    </div>
+
+    <div class="menu-tabs reveal" id="menuTabs">
+      <button class="menu-tab active" data-cat="burgers">Hamburguesas</button>
+      <button class="menu-tab" data-cat="hotdogs">Hot Dogs</button>
+      <button class="menu-tab" data-cat="pollo">Alitas &amp; Boneless</button>
+      <button class="menu-tab" data-cat="frituras">Frituras</button>
+      <button class="menu-tab" data-cat="bebidas">Bebidas</button>
+    </div>
+
+    <div class="menu-legend" id="menuLegend">
+      <span class="ml-key"><span class="sw sw-sen"></span>Sencilla</span>
+      <span class="ml-key"><span class="sw sw-dob"></span>Doble</span>
+      <span class="ml-note">· todos los ingredientes al doble</span>
+    </div>
+
+    <div class="menu-list reveal" id="menuList"></div>
+
+    <div class="combo-banner reveal">
+      <div class="ct">
+        <h3>El Combo TucanTon</h3>
+        <p>Cualquier hamburguesa + papas a la francesa + bebida.</p>
+      </div>
+      <div class="price">+$50</div>
+      <img src="assets/fries.png" alt="">
+    </div>
+
+    <p class="menu-note">Todas las hamburguesas incluyen lechuga, jitomate, cebolla, chiles en vinagre, chile serrano asado y pepinillos. · Precios sujetos a cambio.</p>
+  </div>
+</section>
+
+<!-- ======================= UBICACIÓN ========================= -->
+<section class="section ubi" id="ubicacion">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Ubicación y horarios</span>
+      <h2>Pásate a vernos</h2>
+    </div>
+    <div class="ubi-grid">
+      <div class="hours-card reveal">
+        <h3>Horarios</h3>
+        <div class="hours-row off"><span class="day">Lunes – Miércoles</span><span class="time off">Cerrado</span></div>
+        <div class="hours-row"><span class="day">Jueves</span><span class="time">6:00 – 10:00 pm</span></div>
+        <div class="hours-row"><span class="day">Viernes</span><span class="time">6:00 – 10:00 pm</span></div>
+        <div class="hours-row"><span class="day">Sábado</span><span class="time">4:00 – 10:00 pm</span></div>
+        <div class="hours-row"><span class="day">Domingo</span><span class="time">4:00 – 10:00 pm</span></div>
+        <a class="btn btn-primary" style="width:100%; margin-top:22px;" href="https://maps.app.goo.gl/D7sTSDYnFFfnFBhP8" target="_blank" rel="noopener">📍 Cómo llegar</a>
+      </div>
+      <a class="map-card reveal" href="https://maps.app.goo.gl/D7sTSDYnFFfnFBhP8" target="_blank" rel="noopener" aria-label="Abrir la ubicación de TucanTon en Google Maps">
+        <div class="map-canvas">
+          <span class="map-pin">📍</span>
+          <span class="map-open">Abrir en Google Maps →</span>
+        </div>
+        <div class="map-foot">
+          <div class="addr">Avenida Civac No. 10<small>Col. San Isidro</small></div>
+          <span class="btn btn-ghost">Cómo llegar</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ======================== CONTACTO ========================= -->
+<section class="section contacto" id="contacto">
+  <div class="wrap">
+    <div class="contact-card reveal">
+      <img class="botanical" src="assets/leaf-monstera.png" alt="" style="width:120px; top:-20px; left:-10px; opacity:.5; transform:rotate(20deg);">
+      <img class="botanical" src="assets/eucalyptus.png" alt="" style="width:100px; bottom:-10px; right:0; opacity:.5;">
+      <span class="eyebrow" style="justify-content:center;">Contacto y pedidos</span>
+      <h2>¿Se te antojó? Pide ya 🦜</h2>
+      <p>Escríbenos por WhatsApp y te lo preparamos al momento. También puedes pasar directo al local.</p>
+      <a class="btn btn-wa wa-big" href="https://wa.me/5217772578866" target="_blank" rel="noopener">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.82 11.82 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.515 5.26l-.999 3.648 3.973-1.06zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.148-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.71.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.247-.694.247-1.289.173-1.413z"/></svg>
+        777 257 8866
+      </a>
+      <div class="socials">
+        <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="var(--leaf-dark)"><path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07c0 6.02 4.39 11.01 10.13 11.93v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.69 4.53-4.69 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.95.93-1.95 1.89v2.25h3.32l-.53 3.49h-2.79V24C19.61 23.08 24 18.09 24 12.07z"/></svg></a>
+        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="var(--leaf-dark)"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.72 3.72 0 01-1.38-.9 3.72 3.72 0 01-.9-1.38c-.16-.42-.36-1.06-.41-2.23C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.42 2.17 8.8 2.16 12 2.16zm0 1.62c-3.15 0-3.52.01-4.76.07-1.15.05-1.77.24-2.19.4-.55.21-.94.47-1.35.88-.41.41-.67.8-.88 1.35-.16.42-.35 1.04-.4 2.19-.06 1.24-.07 1.61-.07 4.76s.01 3.52.07 4.76c.05 1.15.24 1.77.4 2.19.21.55.47.94.88 1.35.41.41.8.67 1.35.88.42.16 1.04.35 2.19.4 1.24.06 1.61.07 4.76.07s3.52-.01 4.76-.07c1.15-.05 1.77-.24 2.19-.4.55-.21.94-.47 1.35-.88.41-.41.67-.8.88-1.35.16-.42.35-1.04.4-2.19.06-1.24.07-1.61.07-4.76s-.01-3.52-.07-4.76c-.05-1.15-.24-1.77-.4-2.19a3.63 3.63 0 00-.88-1.35 3.63 3.63 0 00-1.35-.88c-.42-.16-1.04-.35-2.19-.4-1.24-.06-1.61-.07-4.76-.07zm0 2.76a6.16 6.16 0 100 12.32 6.16 6.16 0 000-12.32zm0 10.16a4 4 0 110-8 4 4 0 010 8zm6.41-10.55a1.44 1.44 0 11-2.88 0 1.44 1.44 0 012.88 0z"/></svg></a>
+        <a href="https://wa.me/5217772578866" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="var(--leaf-dark)"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.82 11.82 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.515 5.26l-.999 3.648 3.973-1.06zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.148-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.71.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.247-.694.247-1.289.173-1.413z"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========================= FOOTER ========================= -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="#top">
+          <img src="assets/toucan.png" alt="" style="width:48px;height:48px;object-fit:contain;">
+          <span class="name">Tucan<b style="color:var(--orange)">Ton</b></span>
+        </a>
+        <p>Comida rica para compartir, en un ambiente hogareño y relajado. Hecho con cariño, como en casa.</p>
+      </div>
+      <div>
+        <h4>Horarios</h4>
+        <div class="footer-hours">
+          <div><b>Jue – Vie</b> · 6 – 10 pm</div>
+          <div><b>Sáb – Dom</b> · 4 – 10 pm</div>
+          <div>Lun – Mié · Cerrado</div>
+        </div>
+      </div>
+      <div>
+        <h4>Explora</h4>
+        <div class="footer-links">
+          <a href="#especialidades">Especialidades</a>
+          <a href="#menu">Menú</a>
+          <a href="#ubicacion">Ubicación</a>
+          <a href="https://wa.me/5217772578866" target="_blank" rel="noopener">WhatsApp · 777 257 8866</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> TucanTon · Avenida Civac No. 10, Col. San Isidro</span>
+      <span>Hecho con 🧡 y mucho sabor</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ================= SISTEMA DE PEDIDOS ================= -->
+<div class="om-backdrop" id="omBackdrop"></div>
+<div class="om-modal" id="omModal" role="dialog" aria-modal="true" aria-label="Personalizar platillo"></div>
+
+<aside class="cart-drawer" id="cartDrawer" aria-label="Tu pedido">
+  <div class="cart-top">
+    <h3>🛒 Tu pedido</h3>
+    <button class="om-close" id="cartClose" aria-label="Cerrar" style="position:static">×</button>
+  </div>
+  <div class="cart-items" id="cartItems"></div>
+  <div class="cart-foot">
+    <div class="cart-total"><span class="t-lbl">Total</span><span class="t-val" id="cartTotal">$0</span></div>
+    <button class="btn btn-wa" id="cartWa" disabled>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.82 11.82 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.515 5.26l-.999 3.648 3.973-1.06zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.148-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.71.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.247-.694.247-1.289.173-1.413z"/></svg>
+      Enviar pedido por WhatsApp
+    </button>
+    <p class="micro">Te llevamos a WhatsApp con tu pedido listo para enviar.</p>
+  </div>
+</aside>
+
+<div class="toast" id="toast"><span class="ic">✓</span><span class="tx"></span></div>
+
+<script src="app.js"></script>
+<script src="order.js"></script>
+
+<!-- Tweaks panel (design-time controls; hidden until toggled) -->
+<div id="tweaks-root"></div>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script type="text/babel" src="tweaks-panel.jsx"></script>
+<script type="text/babel" src="tweaks-app.jsx"></script>
+</body>
+</html>
